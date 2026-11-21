@@ -11,9 +11,10 @@ condition.
 
 ## Status
 
-Working paper, v3.2. DOI: [10.5281/zenodo.20562665](https://doi.org/10.5281/zenodo.20562665)
+Working paper, v3.3.1. DOI: [10.5281/zenodo.20562665](https://doi.org/10.5281/zenodo.20562665)
 
-Version 3.2 was deposited on 2026-10-26 as [Zenodo record 23667583](https://zenodo.org/record/23667583).
+Version 3.3 was deposited on 2026-10-27 as [Zenodo record 23678669](https://zenodo.org/record/23678669);
+version 3.3.1 is a targeted coherence correction (O31 cascade).
 
 ## Central Question
 
@@ -214,6 +215,14 @@ bash compile.sh
 This runs `pdflatex -> bibtex -> pdflatex -> pdflatex -> pdflatex` on `tex/FermionicMatterNote.tex` and produces
 `out/FermionicMatterNote.pdf`.
 The fourth LaTeX pass settles the cross-references, so a build from a clean tree ends with no outstanding rerun warning.
+
+## Changes in version 3.3.1
+
+Coherence correction attached to the O31 cascade, aligned with the Ternary Phase Carrier 1.3: the
+colour-to-generation breaking along the neutralisation route is no longer said to be shown closed by an exact
+colour degeneracy, since the O31 colour-triplet results are withdrawn; whether that breaking can arise from the
+colour sector is open. The sum-zero of the carrier's pure-phase regime is the identity $1+\omega+\omega^2=0$,
+and its colour reading is an assumption of the carrier note.
 
 ## Changes in version 3.2
 
