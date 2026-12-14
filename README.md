@@ -11,15 +11,18 @@ condition.
 
 ## Status
 
-Working paper, v3.3.1. DOI: [10.5281/zenodo.20562665](https://doi.org/10.5281/zenodo.20562665)
+Working paper, v3.4. DOI: [10.5281/zenodo.20562665](https://doi.org/10.5281/zenodo.20562665)
 
 Version 3.3 was deposited on 2026-10-27 as [Zenodo record 23678669](https://zenodo.org/record/23678669);
 version 3.3.1 is a targeted coherence correction (O31 cascade).
+Version 3.4 corrects one false citation and one overstated claim, and completes the non-commutation
+hypotheses (see below).
 
 ## Central Question
 
-> The bosonic spectral stratification (gravity at $a_2$, Yang–Mills at $a_4$) derives the bosonic sector of the Standard
-> Model from the admissible spectral functional.
+> The bosonic spectral stratification (gravity at $a_2$, Yang–Mills at $a_4$) supplies, from the admissible spectral
+> functional, a gauge–gravity architecture for a supplied compact structure group; it does not derive the bosonic
+> sector of the Standard Model, whose group is supplied.
 > Do fermions, chirality, hypercharge, and three generations also arise as forced consequences of the admissible Weil
 > fibre, or must they be introduced as additional postulates?
 
@@ -40,9 +43,10 @@ The generation factor carries a supplied rank-three carrier.
 
 ## Structural Chain
 
-Read on the supplied Heisenberg carrier, not derived from the axioms: the admissibility axioms give irreducibility and
-non-commutation only under a representation-theoretic dictionary and an additional sector reading of A3,
-not derived, and neither make the commutator central nor select a finite Heisenberg group (an explicit
+Read on the supplied Heisenberg carrier, not derived from the axioms: the admissibility axioms give irreducibility
+only under a representation-theoretic dictionary and an additional sector reading of A3, not derived, and
+non-commutation only when, in addition, the fibre has dimension greater than one and a conjugate pair generates
+the acting group; they neither make the commutator central nor select a finite Heisenberg group (an explicit
 $\mathfrak{S}_3$ countermodel satisfies the extracted carrier contract).
 
 $$
@@ -215,6 +219,17 @@ bash compile.sh
 This runs `pdflatex -> bibtex -> pdflatex -> pdflatex -> pdflatex` on `tex/FermionicMatterNote.tex` and produces
 `out/FermionicMatterNote.pdf`.
 The fourth LaTeX pass settles the cross-references, so a build from a clean tree ends with no outstanding rerun warning.
+
+## Changes in version 3.4
+
+- Corrected: the central question said that the bosonic stratification derives the bosonic sector of the Standard
+  Model. It supplies a gauge–gravity architecture for a supplied compact structure group; the group is supplied,
+  as the note already states for the gauge input.
+- Corrected citation: the gauge-extended functional $S_\Pi[g,A]$ and the $a_4$ variation are attributed to
+  Presentation Note 8 and Q12, not to Presentation Note 4, which treats the gravitational sector.
+- Completed hypotheses: non-commutation of the admissible generators needs, beyond irreducibility, a fibre of
+  dimension greater than one and a conjugate pair generating the acting group (HeisenbergStructure).
+  Stated in both places where the note cites it, and in this README.
 
 ## Changes in version 3.3.1
 
